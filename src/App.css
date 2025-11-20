@@ -28,11 +28,14 @@ body {
   color: #ffffff;
   font-size: 38px;
   font-weight: bold;
+  padding-bottom: 0px;
+  padding-left: 10px;
 }
 .role {
   color: #ffffff;
   font-size: 32px;
   font-weight: 400;
+  padding-left: 10px;
 }
 .playlist-div {
   display: flex;
@@ -61,12 +64,12 @@ body {
   margin-right: 50px;
   margin-left: 50px;
 }
-.empty-div{
+.empty-div {
   display: flex;
   justify-content: center;
   align-items: center;
 }
-.no-songs{
+.no-songs {
   color: #ffffff;
   font-size: 32px;
   font-weight: bold;
