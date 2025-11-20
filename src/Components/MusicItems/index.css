@@ -1,0 +1,51 @@
+.music-list-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+    border: 1px solid #ffffff;
+    border-radius: 7px;
+    margin-bottom: 9px;
+    padding: 10px;
+}
+.info-div{
+    display: flex;
+    align-items: center;
+    width: 500px;
+}
+.music-track-img{
+    height: 90px;
+    width: 140px;
+    margin-right: 20px;
+}
+.small-div{
+    display: flex;
+    flex-direction: column;
+}
+.song-name{
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+}
+.song-role{
+    color: #3b82f6;
+    font-size: 18px;
+    font-weight: 500;
+}
+.duration-div{
+    display: flex;
+    align-items: center;
+}
+.duration{
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 50px;
+}
+.del-btn{
+    background-color: transparent;
+    outline: none;
+    cursor: pointer;
+    color: #ffffff;
+    border: none;
+}

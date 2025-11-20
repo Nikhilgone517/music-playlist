@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.main-page {
+  background-color: #152850;
+  min-height: 100vh;
+  font-family: 'Roboto';
+}
+.Ed-sheerean-cover-img {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/music-playlist/music-playlist-Edsheeran-bg.png');
+  background-size: cover;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-left: 100px;
+}
+.name {
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: bold;
+}
+.role {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 400;
+}
+.playlist-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+.playList-heading {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: bold;
+}
+.search-input {
+  cursor: pointer;
+  outline: none;
+  background-color: transparent;
+  border: 1px solid #ffffff;
+  color: #cbd5e1;
+  padding-left: 15px;
+  height: 30px;
+  width: 20%;
+}
+.music-list {
+  padding: 0;
+  margin-right: 50px;
+  margin-left: 50px;
+}
+.empty-div{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.no-songs{
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: bold;
+}
